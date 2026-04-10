@@ -1,0 +1,12 @@
+[
+    {
+        "caption": "SetOps",
+        "children": [
+            {
+                "command": "setops_run_from_sidebar",
+                "caption": "Operation with...",
+                "args": {"paths": []}
+            }
+        ]
+    }
+]

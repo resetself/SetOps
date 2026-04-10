@@ -1,0 +1,13 @@
+[
+    {
+        "caption": "-"
+    },
+    {
+        "caption": "Operation with...",
+        "command": "setops_operation_with"
+    },
+    {
+        "caption": "Operation with Active Tab",
+        "command": "setops_operation_with_active_tab"
+    }
+]
